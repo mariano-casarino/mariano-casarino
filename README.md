@@ -55,16 +55,16 @@ Sistema completo de autenticación (login, registro y recuperación de contrase�
 
 ### 🗂️ Otros proyectos
 
-**🌐 [Portafolio Profesional](https://github.com/marian-casa/Portafolio.git)**
-Sitio web personal responsive.
-`HTML` `CSS` `Bootstrap`
+**🌐 [Porfolio](https://porfolio-mariano-casarino.vercel.app/)**
+Carta de presentación personal. Diseño one-page con modo oscuro, responsive y mobile-first. Accesibilidad: focus trap en modales, aria-labels y prefers-reduced-motion. SEO: Open Graph, meta tags y deploy en Vercel. Datos separados en módulos y hooks reutilizables (useTabs)
+`React 19` `Vite` `Tailwind CSS`
 
 **🏋️ [GymFusion](https://github.com/marian-casa/JS-ProyectoFinal-Casarino.git)**
 E-commerce con manejo del DOM, de productos relacionados al gimnasio (suplementos, máquinas, pesas rusas, remeras), con manejo simple de carrito de compras.
 `HTML` `CSS` `Bootstrap` `Javascript`
 
 **⌨️ [SwitchPro](https://github.com/marian-casa/DesarrolloWeb-PF-Casarino)**
-Landing page de e-commerce para teclados mecánicos, con carrusel de productos destacados, sección de guía de compra y catálogo de productos.
+Landing page de e-commerce para una tienda de teclados mecánicos, con carrusel de productos destacados, sección de guía de compra y catálogo de productos.
 `HTML` `CSS` `SASS` `Bootstrap`
 
 ---
@@ -72,9 +72,9 @@ Landing page de e-commerce para teclados mecánicos, con carrusel de productos d
 ## 📫 Contacto
 
 - 📧 [mariano.e.casarino@gmail.com](mailto:mariano.e.casarino@gmail.com)
-- 🌐 [Mi portafolio](https://portafolio-mariano-casarino.netlify.app/)
+- 🌐 [Porfolio](https://porfolio-mariano-casarino.vercel.app/)
 - 💼 [LinkedIn](https://www.linkedin.com/in/mariano-casarino-7b9100247)
-- 📄 [Descargar CV (PDF)](https://drive.google.com/file/d/1fooXNKTRv4fc7Dekx_ORXHbXl68hofCP/view?usp=sharing)
+- 📄 [Ver CV](https://drive.google.com/file/d/1fooXNKTRv4fc7Dekx_ORXHbXl68hofCP/view?usp=sharing)
 
 ---
 <!-- 
