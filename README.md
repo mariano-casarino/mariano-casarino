@@ -71,7 +71,7 @@ Landing page de e-commerce para una tienda de teclados mecánicos, con carrusel 
 
 ## 📫 Contacto
 
-- 📧 [Gmail](mailto:mariano.e.casarino@://gmail.com)
+- 📧 [Contactame por Gmail](mailto:mariano.e.casarino@gmail.com?subject=Contactando%20desde%20GitHub)
 - 🌐 [Porfolio](https://porfolio-mariano-casarino.vercel.app/)
 - 💼 [LinkedIn](https://www.linkedin.com/in/mariano-casarino-7b9100247)
 - 📄 [Ver CV](https://drive.google.com/file/d/1fooXNKTRv4fc7Dekx_ORXHbXl68hofCP/view?usp=sharing)
