@@ -1,12 +1,12 @@
 # 👋 ¡Hola! Soy Mariano Casarino
 
-Desarrollador Full Stack Jr con formación en el ISPC. Trabajo con tecnologías como Angular, React, Django y PostgreSQL, y tengo experiencia construyendo proyectos web reales de punta a punta.
+Desarrollador Full Stack Jr con formación en el ISPC. Trabajo con tecnologías como Angular, React, Django y PostgreSQL, y tengo experiencia construyendo proyectos web reales de punta a punta: desde el diseño de wireframes, modelos relacionales y diagramas de bases de datos, hasta la automatización de pruebas e integración continua (CI/CD) en cada despliegue de la aplicación."
 
 🎓 Estudiante de Tercer año en la Tecnicatura en Desarrollo de Software del ISPC      
 📍 Córdoba, Argentina
 
 Actualmente desarrollando:
-- **SGMB** (Sistema de Gestión de Mesas para Bares) — app en tiempo real con Django Channels + Angular + Docker, en equipo (OpenCode).
+- **SGMB** (Sistema de Gestión de Mesas para Bares) — app en tiempo real con Django Channels + Angular + Docker, en equipo (OpenCodeISPC).
 - **KmSplit** — app mobile-first para automatizar el reparto justo del gasto de combustible en autos compartidos.
 
 ✅ Disponible para oportunidades como Full Stack Developer Jr.
@@ -42,36 +42,36 @@ Actualmente desarrollando:
 ## 📌 Proyectos Destacados
 
 **🍽️ [SGMB - Sistema de Gestión de Mesas para Bares](https://github.com/OpenCodeISPC/Sistema-de-Gestion-de-Mesas.git)**
-Sistema de gestión en tiempo real para bares, desarrollado en equipo (OpenCode) bajo metodología Scrum. Angular + Django REST Framework + Django Channels (WebSockets) + base de datos híbrida PostgreSQL/MongoDB, todo dockerizado.
+Sistema de gestión en tiempo real para bares, desarrollado en equipo (OpenCode) bajo metodología Scrum. Angular + Django REST Framework + Django Channels (WebSockets) + base de datos híbrida PostgreSQL/MongoDB, todo dockerizado. 
 `Angular` `Django` `DRF` `WebSockets` `PostgreSQL` `MongoDB` `Docker`
 
 **⛽ [KmSplit](https://github.com/marian-casa/KmSplit)**
-App mobile-first para automatizar el reparto de gastos de combustible compartido en proporción a los kilómetros recorridos, nacida de una necesidad real que antes resolvía con una planilla de Excel.
+App mobile-first para automatizar el reparto de gastos de combustible compartido en proporción a los kilómetros recorridos, nacida de una necesidad real que antes resolvía con una planilla de Excel. 
 `Django` `DRF` `Angular` `PostgreSQL` `Docker`
 
 **🔐 [Sistema de Autenticación con Recuperación OTP](https://github.com/marian-casa/DesafioTecnico.git)**
-Sistema completo de autenticación (login, registro y recuperación de contraseña por OTP) con backend en DRF y frontend en Angular 21, UI con diseño glassmorphism y tests unitarios con Pytest.
+Sistema completo de autenticación (login, registro y recuperación de contraseña por OTP) con backend en DRF y frontend en Angular 21, UI con diseño glassmorphism y tests unitarios con Pytest. 
 `Django REST Framework` `Angular` `Auth` `OTP` `Pytest`
 
 ### 🗂️ Otros proyectos
 
 **🌐 [Porfolio](https://porfolio-mariano-casarino.vercel.app/)**
-Carta de presentación personal. Diseño one-page con modo oscuro, responsive y mobile-first. Accesibilidad: focus trap en modales, aria-labels y prefers-reduced-motion. SEO: Open Graph, meta tags y deploy en Vercel. Datos separados en módulos y hooks reutilizables (useTabs)
+Carta de presentación personal. Diseño one-page con modo oscuro, responsive y mobile-first. Accesibilidad: focus trap en modales, aria-labels y prefers-reduced-motion. SEO: Open Graph, meta tags y deploy en Vercel. Datos separados en módulos y hooks reutilizables (useTabs) 
 `React 19` `Vite` `Tailwind CSS`
 
 **🏋️ [GymFusion](https://github.com/marian-casa/JS-ProyectoFinal-Casarino.git)**
-E-commerce con manejo del DOM, de productos relacionados al gimnasio (suplementos, máquinas, pesas rusas, remeras), con manejo simple de carrito de compras.
+E-commerce con manejo del DOM, de productos relacionados al gimnasio (suplementos, máquinas, pesas rusas, remeras), con manejo simple de carrito de compras. 
 `HTML` `CSS` `Bootstrap` `Javascript`
 
 **⌨️ [SwitchPro](https://github.com/marian-casa/DesarrolloWeb-PF-Casarino)**
-Landing page de e-commerce para una tienda de teclados mecánicos, con carrusel de productos destacados, sección de guía de compra y catálogo de productos.
+Landing page de e-commerce para una tienda de teclados mecánicos, con carrusel de productos destacados, sección de guía de compra y catálogo de productos. 
 `HTML` `CSS` `SASS` `Bootstrap`
 
 ---
 
 ## 📫 Contacto
 
-- 📧 [mariano.e.casarino@gmail.com](mailto:mariano.e.casarino@gmail.com)
+- 📧 [Gmail](mailto:mariano.e.casarino@://gmail.com)
 - 🌐 [Porfolio](https://porfolio-mariano-casarino.vercel.app/)
 - 💼 [LinkedIn](https://www.linkedin.com/in/mariano-casarino-7b9100247)
 - 📄 [Ver CV](https://drive.google.com/file/d/1fooXNKTRv4fc7Dekx_ORXHbXl68hofCP/view?usp=sharing)
