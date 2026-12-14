@@ -55,7 +55,7 @@ Sistema completo de autenticación (login, registro y recuperación de contrase�
 
 ### 🗂️ Otros proyectos
 
-**🌐 [Porfolio](https://porfolio-mariano-casarino.vercel.app/)**
+**🌐 [Porfolio](https://portfolio-mariano-casarino.vercel.app/)**
 Carta de presentación personal. Diseño one-page con modo oscuro, responsive y mobile-first. Accesibilidad: focus trap en modales, aria-labels y prefers-reduced-motion. SEO: Open Graph, meta tags y deploy en Vercel. Datos separados en módulos y hooks reutilizables (useTabs) 
 `React 19` `Vite` `Tailwind CSS`
 
